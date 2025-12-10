@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex_04</title>
+</head>
+<body>
+    <button id="meuBotao">Clique aqui!</button>
+
+<script>
+  document.getElementById('meuBotao').addEventListener('click', function(event) {
+    alert("Botão clicado!");
+    console.log(event.type); // Mostra o tipo do evento no console, que será "click"
+    console.log(event.target); // Mostra o elemento que disparou o evento, que será o botão
+  });
+</script>
+</body>
+</html>

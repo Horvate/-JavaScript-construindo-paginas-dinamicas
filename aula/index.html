@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat&family=Numans&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css">
+    <title>Projeto</title>
+</head>
+
+<body>
+    <main>
+        <img src="./img/bag.png" alt="Sacolas de Compras">
+        <form>
+            <input type="text" placeholder="Digite o item que deseja adicionar" class="item-input" id="input-item">
+            <button class="button-item" id="adicionar-item" type="button">Salvar item</button>
+        </form>
+        <div class="lista-container">
+            <h2>Lista de compras</h2>
+            <hr />
+            <ul id="lista-de-compras"></ul>
+            <p class="mensagem-lista-vazia">Não há nenhum item na lista no momento.</p>
+        </div>
+    </main>
+    <script src="./scripts/index.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.container-principal {
+    margin-top: 40px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 350px;
+    text-align: center;
+}
+
+li {
+    text-align: left;
+    margin: 10px;
+}
+
+
+#input-item {
+    width: 70%;
+    padding: 10px;
+    margin: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#salvar-item {
+    padding: 10px 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#salvar-item:hover {
+    background: #0056b3;
+}
+
+#lista-de-filmes {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 13px;
+    margin: 2px;
+}
+
+.fintcheckbox {
+    margin: 5px;
+}
+
+.fintcheckbox input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    transform: scale(1.0);
+}
+
+.checkbox span {
+    font-size: 20px;
+    color: #333;
+}
+
+/* Quando marcar o checkbox */
+.checkbox input[type="checkbox"]:checked + span {
+    text-decoration: line-through;
+    color: gray;
+}
